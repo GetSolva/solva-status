@@ -1,7 +1,7 @@
 url: $DASHBOARD_API_HEALTH_URL
 status: up
 code: 200
-responseTime: 222
-lastUpdated: 2026-12-05T03:55:40.663Z
+responseTime: 216
+lastUpdated: 2026-12-06T03:35:33.158Z
 startTime: 2026-11-10T02:44:58.662Z
 generator: Upptime <https://github.com/upptime/upptime>
