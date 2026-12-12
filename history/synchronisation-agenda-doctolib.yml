@@ -1,7 +1,7 @@
 url: $BRIDGE_HEALTH_URL
 status: up
 code: 200
-responseTime: 190
-lastUpdated: 2026-12-11T11:50:59.620Z
+responseTime: 234
+lastUpdated: 2026-12-12T12:00:42.089Z
 startTime: 2026-11-10T02:44:59.073Z
 generator: Upptime <https://github.com/upptime/upptime>
