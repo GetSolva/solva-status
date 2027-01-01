@@ -4,7 +4,6 @@ repo: solva-status
 # Technical addresses stay in repository secrets: the public page shows the service, not its host.
 secrets:
   - DASHBOARD_API_HEALTH_URL
-  - BRIDGE_HEALTH_URL
 
 # Keep the existing slugs so Upptime retains service history and incident links.
 sites:
@@ -18,10 +17,6 @@ sites:
   - name: Solva server (WhatsApp, widget, reminders)
     slug: serveur-solva-whats-app-widget-rappels
     url: $DASHBOARD_API_HEALTH_URL
-    __dangerous__body_down_if_text_missing: '"status":"ok"'
-  - name: Doctolib calendar sync
-    slug: synchronisation-agenda-doctolib
-    url: $BRIDGE_HEALTH_URL
     __dangerous__body_down_if_text_missing: '"status":"ok"'
   - name: Patient portal
     slug: espace-patient
